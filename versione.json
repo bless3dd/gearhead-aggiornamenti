@@ -1,7 +1,7 @@
 {
-  "versione": "1.0.15",
-  "note": "Aggiornamento dell applicazione",
-  "pubblicato": "2026-10-11T11:46:20.075Z",
-  "installer": "https://github.com/bless3dd/gearhead-aggiornamenti/releases/download/v1.0.15/GearHead.Customs.1.0.15.msi",
-  "url": "https://github.com/bless3dd/gearhead-aggiornamenti/releases/tag/v1.0.15"
+  "versione": "1.0.16",
+  "note": "Nuovo stile: la finestra non ha piu' la barra di Windows, riduci, ingrandisci e chiudi stanno nella barra in alto dell'app. Arriva anche l'avvio con Windows, da Impostazioni.",
+  "pubblicato": "2026-12-08T03:01:36.599Z",
+  "installer": "https://github.com/bless3dd/gearhead-aggiornamenti/releases/download/v1.0.16/GearHead.Customs.1.0.16.msi",
+  "url": "https://github.com/bless3dd/gearhead-aggiornamenti/releases/tag/v1.0.16"
 }
